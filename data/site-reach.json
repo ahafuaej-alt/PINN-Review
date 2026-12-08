@@ -4,10 +4,10 @@
   "provider": "GoatCounter",
   "trackingEndpoint": "https://pinn-review-atlas.goatcounter.com/count",
   "trackingStartedAt": "2026-08-12",
-  "updatedAt": "2026-12-07T13:00:00.000Z",
+  "updatedAt": "2026-12-08T14:00:00.000Z",
   "visits": {
-    "total": 509,
-    "last30Days": 111
+    "total": 512,
+    "last30Days": 114
   },
   "countries": {
     "reached": 20,
@@ -20,7 +20,7 @@
       {
         "code": "KZ",
         "name": "Kazakhstan",
-        "visits": 77
+        "visits": 80
       },
       {
         "code": "SE",
