@@ -4,9 +4,9 @@
   "provider": "GoatCounter",
   "trackingEndpoint": "https://pinn-review-atlas.goatcounter.com/count",
   "trackingStartedAt": "2026-08-12",
-  "updatedAt": "2026-12-17T10:00:00.000Z",
+  "updatedAt": "2026-12-18T09:00:00.000Z",
   "visits": {
-    "total": 526,
+    "total": 527,
     "last30Days": 45
   },
   "countries": {
@@ -35,7 +35,7 @@
       {
         "code": "AT",
         "name": "Austria",
-        "visits": 19
+        "visits": 20
       }
     ]
   },
