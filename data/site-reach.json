@@ -4,10 +4,10 @@
   "provider": "GoatCounter",
   "trackingEndpoint": "https://pinn-review-atlas.goatcounter.com/count",
   "trackingStartedAt": "2026-08-12",
-  "updatedAt": "2026-12-30T10:00:00.000Z",
+  "updatedAt": "2026-12-31T11:00:00.000Z",
   "visits": {
     "total": 537,
-    "last30Days": 42
+    "last30Days": 40
   },
   "countries": {
     "reached": 23,
